@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { Network, ShieldCheck, TrendingUp, Sparkles, ExternalLink, Wand2, Loader2, Image as ImageIcon, ArrowRightLeft, UserCheck } from 'lucide-react';
+import { Network, ShieldCheck, TrendingUp, Cpu, ExternalLink, Wand2, Loader2, Image as ImageIcon, ArrowRightLeft, UserCheck } from 'lucide-react';
 import { ProjectSpec } from '@/lib/types';
 import { PROJECTS } from '@/lib/portfolioData';
 import { soundEngine } from '@/lib/audio';
@@ -416,7 +416,7 @@ export default function HolodeckProjects({ onOpenSpecModal }: HolodeckProjectsPr
           <div className="p-6 space-y-4">
             <div className="flex justify-between items-start">
               <span className="px-2.5 py-1 border border-[#00ffaa]/50 bg-[#00ffaa]/10 text-[#00ffaa] font-mono text-xs rounded flex items-center gap-1.5 font-bold">
-                <Sparkles className="w-3.5 h-3.5" /> GEMINI 4.0 IMAGEN // SYSTEM ARCHITECTURE GENERATOR
+                <Cpu className="w-3.5 h-3.5" /> NEURAL ENGINE // SYSTEM ARCHITECTURE GENERATOR
               </span>
               <span className="text-xs font-mono text-slate-400">Vultr Hackathon Top 50 AI Engine</span>
             </div>

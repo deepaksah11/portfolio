@@ -69,7 +69,7 @@ export default function TerminalDeck({ isOpen, onClose, onTriggerAi }: TerminalD
       switch (cmd) {
         case 'help':
           respContent = `Available Commands:
-  • ai <query>       : Query Deepak's Gemini AI Agent
+  • ai <query>       : Query Deepak's Neural AI Agent
   • speak <text>     : Synthesize TTS Audio transmission
   • stack            : Print primary technologies & frameworks
   • projects         : Navigate to Holodeck Project Vault

@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Cpu, Sparkles, Terminal, Volume2, VolumeX, Menu, X } from 'lucide-react';
+import { Cpu, Bot, Terminal, Volume2, VolumeX, Menu, X } from 'lucide-react';
 import { soundEngine } from '@/lib/audio';
 
 interface HeaderHUDProps {
@@ -113,7 +113,7 @@ export default function HeaderHUD({ onToggleAiModal, onToggleTerminal }: HeaderH
               <span className="text-[10px] text-slate-500">FPS: 60 // PING: 12ms</span>
             </div>
 
-            {/* Gemini AI Neural Assistant Trigger */}
+            {/* AI Neural Assistant Trigger */}
             <motion.button
               whileHover={{ scale: 1.05, backgroundColor: 'rgba(0, 255, 170, 0.25)' }}
               whileTap={{ scale: 0.95 }}
@@ -124,7 +124,7 @@ export default function HeaderHUD({ onToggleAiModal, onToggleTerminal }: HeaderH
               title="Launch DEEPAK-AI Neural Agent"
               className="px-3 py-1.5 border border-[#00ffaa]/50 rounded bg-[#00ffaa]/10 text-[#00ffaa] font-mono text-xs transition shadow-[0_0_15px_rgba(0,255,170,0.25)] flex items-center gap-1.5 cursor-pointer"
             >
-              <Sparkles className="w-3.5 h-3.5 animate-spin-slow" />
+              <Bot className="w-3.5 h-3.5" />
               <span className="hidden sm:inline">DEEPAK-AI</span>
               <span className="w-2 h-2 rounded-full bg-[#00ffaa] animate-pulse"></span>
             </motion.button>

@@ -2,7 +2,7 @@
 
 import React, { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Sparkles, X, Search, Volume2, Send, Globe, Loader2 } from 'lucide-react';
+import { Bot, X, Search, Volume2, Send, Globe, Loader2 } from 'lucide-react';
 import { AiChatMessage } from '@/lib/types';
 import { soundEngine } from '@/lib/audio';
 
@@ -16,7 +16,7 @@ export default function AiConsoleModal({ isOpen, onClose }: AiConsoleModalProps)
     {
       id: 'welcome',
       sender: 'ai',
-      text: 'Greetings. I am Deepak Sah\'s Neural Intelligence Agent powered by Gemini AI. Ask me about Deepak\'s Spring Boot microservices, Java architecture, DSA proficiency, or recruiter questions.',
+      text: "Greetings. I am Deepak Sah's Neural Intelligence Agent. Ask me about Deepak's Spring Boot microservices, Java architecture, DSA proficiency, or recruiter questions.",
       timestamp: 'ONLINE',
     },
   ]);
@@ -176,10 +176,10 @@ export default function AiConsoleModal({ isOpen, onClose }: AiConsoleModalProps)
             {/* Panel Header */}
             <div className="flex items-center justify-between border-b border-[#00ffaa]/30 pb-3">
               <div className="flex items-center space-x-2 font-mono text-xs">
-                <Sparkles className="w-4 h-4 text-[#00ffaa] animate-pulse" />
+                <Bot className="w-4 h-4 text-[#00ffaa] animate-pulse" />
                 <span className="font-orbitron font-bold text-white text-base">DEEPAK-AI // NEURAL INTELLIGENCE</span>
                 <span className="px-2 py-0.5 bg-[#00ffaa]/20 text-[#00ffaa] border border-[#00ffaa]/40 rounded text-[10px]">
-                  gemini-flash
+                  v9.4 ACTIVE
                 </span>
               </div>
               <motion.button
